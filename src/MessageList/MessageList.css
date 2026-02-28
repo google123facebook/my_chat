@@ -1,0 +1,12 @@
+.MessageList {
+    list-style: none;
+    width: 100%;
+    height: 90%;
+    padding: 10px;
+    overflow-y: scroll;
+    box-sizing: border-box;
+    background-color: yellow;
+    scrollbar-width: thin;
+    scrollbar-color: rgb(129, 129, 129) transparent;
+}
+

@@ -1,0 +1,57 @@
+[debug] [2026-02-28T07:14:05.684Z] ----------------------------------------------------------------------
+[debug] [2026-02-28T07:14:05.690Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\suroj\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js serve
+[debug] [2026-02-28T07:14:05.690Z] CLI Version:   13.33.0
+[debug] [2026-02-28T07:14:05.691Z] Platform:      win32
+[debug] [2026-02-28T07:14:05.691Z] Node Version:  v18.15.0
+[debug] [2026-02-28T07:14:05.693Z] Time:          Sat Feb 28 2026 12:44:05 GMT+0530 (India Standard Time)
+[debug] [2026-02-28T07:14:05.693Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-02-28T07:14:05.738Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-02-28T07:14:06.224Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-28T07:14:06.224Z] > authorizing via signed-in user (surojitmajicsc@gmail.com)
+[debug] [2026-02-28T07:14:06.224Z] [iam] checking project my-chat-87c7a for permissions ["firebase.projects.get"]
+[debug] [2026-02-28T07:14:06.225Z] Checked if tokens are valid: false, expires at: 1755272823510
+[debug] [2026-02-28T07:14:06.226Z] Checked if tokens are valid: false, expires at: 1755272823510
+[debug] [2026-02-28T07:14:06.226Z] > refreshing access token with scopes: []
+[debug] [2026-02-28T07:14:06.227Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-02-28T07:14:06.227Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-02-28T07:14:07.228Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-02-28T07:14:07.229Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-02-28T07:14:08.624Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/my-chat-87c7a:testIamPermissions [none]
+[debug] [2026-02-28T07:14:08.625Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/my-chat-87c7a:testIamPermissions x-goog-quota-user=projects/my-chat-87c7a
+[debug] [2026-02-28T07:14:08.625Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/my-chat-87c7a:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2026-02-28T07:14:08.639Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-02-28T07:14:08.639Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[debug] [2026-02-28T07:14:11.398Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/my-chat-87c7a:testIamPermissions 200
+[debug] [2026-02-28T07:14:11.398Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/my-chat-87c7a:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2026-02-28T07:14:11.399Z] Checked if tokens are valid: true, expires at: 1772266446230
+[debug] [2026-02-28T07:14:11.399Z] Checked if tokens are valid: true, expires at: 1772266446230
+[debug] [2026-02-28T07:14:11.399Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/my-chat-87c7a [none]
+[debug] [2026-02-28T07:14:12.924Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/my-chat-87c7a 200
+[debug] [2026-02-28T07:14:12.924Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/my-chat-87c7a {"projectNumber":"527663249598","projectId":"my-chat-87c7a","lifecycleState":"ACTIVE","name":"my chat","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-06-28T09:20:26.583318Z"}
+[info] 
+[info] === Serving from 'C:\Users\suroj\Desktop\My Chat\my-chat'...
+[info] 
+[debug] [2026-02-28T07:14:12.935Z] Checked if tokens are valid: true, expires at: 1772266446230
+[debug] [2026-02-28T07:14:12.936Z] Checked if tokens are valid: true, expires at: 1772266446230
+[debug] [2026-02-28T07:14:12.937Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/my-chat-87c7a/sites 
+[debug] [2026-02-28T07:14:14.723Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/my-chat-87c7a/sites 200
+[debug] [2026-02-28T07:14:14.724Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/my-chat-87c7a/sites {"sites":[{"name":"projects/my-chat-87c7a/sites/my-chat-87c7a","defaultUrl":"https://my-chat-87c7a.web.app","appId":"1:527663249598:web:6c6ce3014edcb442cf46ef","type":"DEFAULT_SITE"}]}
+[debug] [2026-02-28T07:14:14.726Z] Checked if tokens are valid: true, expires at: 1772266446230
+[debug] [2026-02-28T07:14:14.726Z] Checked if tokens are valid: true, expires at: 1772266446230
+[debug] [2026-02-28T07:14:14.726Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/my-chat-87c7a/webApps/1:527663249598:web:6c6ce3014edcb442cf46ef/config [none]
+[debug] [2026-02-28T07:14:16.200Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/my-chat-87c7a/webApps/1:527663249598:web:6c6ce3014edcb442cf46ef/config 200
+[debug] [2026-02-28T07:14:16.200Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/my-chat-87c7a/webApps/1:527663249598:web:6c6ce3014edcb442cf46ef/config {"projectId":"my-chat-87c7a","appId":"1:527663249598:web:6c6ce3014edcb442cf46ef","databaseURL":"https://my-chat-87c7a-default-rtdb.asia-southeast1.firebasedatabase.app","storageBucket":"my-chat-87c7a.firebasestorage.app","apiKey":"AIzaSyDjzvAYenCyzGXeOUQzGy2Z54VUMLOKMPQ","authDomain":"my-chat-87c7a.firebaseapp.com","messagingSenderId":"527663249598","measurementId":"G-L4RNER8KGP","projectNumber":"527663249598","version":"2"}
+[debug] [2026-02-28T07:14:16.924Z] Checked if tokens are valid: true, expires at: 1772266446230
+[debug] [2026-02-28T07:14:16.924Z] Checked if tokens are valid: true, expires at: 1772266446230
+[debug] [2026-02-28T07:14:16.926Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/my-chat-87c7a [none]
+[debug] [2026-02-28T07:14:17.725Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/my-chat-87c7a 200
+[debug] [2026-02-28T07:14:17.726Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/my-chat-87c7a {"projectId":"my-chat-87c7a","projectNumber":"527663249598","displayName":"my chat","name":"projects/my-chat-87c7a","resources":{"hostingSite":"my-chat-87c7a","realtimeDatabaseInstance":"my-chat-87c7a-default-rtdb"},"state":"ACTIVE","etag":"1_5a833a90-a534-4b6d-b347-e743bbef217e"}
+[info] i  hosting[my-chat-87c7a]: Serving hosting files from: build {"metadata":{"emulator":{"name":"hosting"},"message":"Serving hosting files from: \u001b[1mbuild\u001b[22m"}}
+[info] +  hosting[my-chat-87c7a]: Local server: http://localhost:5000 {"metadata":{"emulator":{"name":"hosting"},"message":"Local server: \u001b[4m\u001b[1mhttp://localhost:5000\u001b[22m\u001b[24m"}}
+[info] i  hosting: ::1 - - [28/Feb/2026:07:16:08 +0000] "GET / HTTP/1.1" 200 644 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [28/Feb/2026:07:16:08 +0000] \"GET / HTTP/1.1\" 200 644 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [28/Feb/2026:07:16:09 +0000] "GET /manifest.json HTTP/1.1" 200 492 "http://localhost:5000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [28/Feb/2026:07:16:09 +0000] \"GET /manifest.json HTTP/1.1\" 200 492 \"http://localhost:5000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [28/Feb/2026:07:16:11 +0000] "GET /static/css/main.95ec9c98.css HTTP/1.1" 200 - "http://localhost:5000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [28/Feb/2026:07:16:11 +0000] \"GET /static/css/main.95ec9c98.css HTTP/1.1\" 200 - \"http://localhost:5000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [28/Feb/2026:07:16:11 +0000] "GET /static/js/main.a73224b7.js HTTP/1.1" 200 - "http://localhost:5000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [28/Feb/2026:07:16:11 +0000] \"GET /static/js/main.a73224b7.js HTTP/1.1\" 200 - \"http://localhost:5000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [28/Feb/2026:07:16:11 +0000] "GET /logo192.png HTTP/1.1" 200 5347 "http://localhost:5000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [28/Feb/2026:07:16:11 +0000] \"GET /logo192.png HTTP/1.1\" 200 5347 \"http://localhost:5000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36\""}}
+[info] i  hosting: ::1 - - [28/Feb/2026:07:16:11 +0000] "GET /favicon.ico HTTP/1.1" 200 - "http://localhost:5000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" {"metadata":{"emulator":{"name":"hosting"},"message":"::1 - - [28/Feb/2026:07:16:11 +0000] \"GET /favicon.ico HTTP/1.1\" 200 - \"http://localhost:5000/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36\""}}

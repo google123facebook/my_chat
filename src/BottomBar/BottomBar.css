@@ -1,0 +1,15 @@
+.BottomBar {
+    height: 10%;
+    width: 100%;
+    background-color: gray;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+.endCallBtn img {
+    width: 30px;
+    height: fit-content;
+    object-fit: contain;
+}

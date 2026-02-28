@@ -1,0 +1,22 @@
+.UserListSection {
+    background-color: green;
+    width: 20%;
+    height: 100%;
+    padding: 0 5px;
+    overflow-y:scroll;
+    scrollbar-width: thin;
+    scrollbar-color: rgb(129, 129, 129) transparent;
+    list-style: none;
+}
+
+@media (min-width: 1000px) and (max-width: 1400px) {
+    .UserListSection {
+        width: 25%;
+    }
+}
+
+@media (max-width: 1000px) {
+    .UserListSection{
+        width: 100%;
+    }
+}

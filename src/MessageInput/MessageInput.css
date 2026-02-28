@@ -1,0 +1,27 @@
+.MessageInput {
+    background-color: aqua;
+    width: 100%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 0 10px;
+}
+
+.MessageInput input[type='text'] {
+    height: 50%;
+    width: 80%;
+    border: none;
+    outline: none;
+    font-size: 17px;
+    padding: 0 2px;
+}
+
+.MessageInput input[type='submit'] {
+    height: 50%;
+    width: 20%;
+    border: none;
+    outline: none;
+    font-size: 17px;
+}

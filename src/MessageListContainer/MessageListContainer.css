@@ -1,0 +1,17 @@
+.MessageListContainer {
+    background-color: red;
+    width: 20%;
+    height: 100%;
+}
+
+@media (min-width: 1000px) and (max-width: 1400px) {
+    .MessageListContainer {
+        width: 25%;
+    }
+}
+
+@media (max-width: 1000px) {
+    .MessageListContainer {
+        width: 100%;
+    }
+}

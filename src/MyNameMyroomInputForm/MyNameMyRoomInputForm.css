@@ -1,0 +1,39 @@
+.MyNameMyRoomInputForm{
+    width: 100vw;
+    height: 100vh;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 90px;
+    align-items: center;
+}
+
+.MyNameMyRoomInputForm h2 {
+    text-transform: uppercase;
+}
+
+
+.MyNameMyRoomInputForm form {
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+    width: 300px;
+    height: 250px;
+    border-radius: 5px;
+}
+
+.MyNameMyRoomInputForm input {
+    width: 100%;
+    padding: 7px;
+    border: none;
+    outline: none;
+    font-size: 17px;
+    border-radius: 5px;
+}
+
+.MyNameMyRoomInputForm input[type='submit'] {
+    width: 100%;
+}
